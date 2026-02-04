@@ -10,12 +10,12 @@ import { Component } from '@angular/core';
 export class table {
    
 products = 
-   [ {productname:'tv',price:'10000'},
-    {productname:'laptop',price:'40000'},
-    {productname:'mobile',price:'30000'},
-    {productname:'headphone',price:'4000'},
-    {productname:'speaker',price:'7000'},
-    {productname:'watch',price:'15000'}
+   [ {productname:'Tv',price:'10000',details:'view'},
+    {productname:'Laptop',price:'40000',details:'view'},
+    {productname:'Mobile',price:'30000',details:'view'},
+    {productname:'Headphone',price:'4000',details:'view'},
+    {productname:'Speaker',price:'7000', details:'view'},
+    {productname:'Watch',price:'15000',details:'view'}
    ]
 
 }

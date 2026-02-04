@@ -1,5 +1,5 @@
 nav{
-    background-color: rgb(237, 137, 101);
+    background-color: rgb(166, 48, 239);
     padding: 15px;
     border-radius: 10px;
     gap: 20px;
@@ -9,4 +9,6 @@ a{
     text-decoration: none;
     font-size: 18px;
     font-weight: bold;
+    text-align: center;
+    justify-content: center ;
 }
